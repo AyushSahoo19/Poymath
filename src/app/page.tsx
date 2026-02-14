@@ -64,6 +64,13 @@ const menuItems = [
     color: "#0ea5e9",
     bg: "#e0f2fe",
   },
+  {
+    icon: ClipboardList,
+    label: "Checklists",
+    href: "/checklists",
+    color: "#db2777",
+    bg: "#fce7f3",
+  },
 ];
 
 const quickStats = [
